@@ -50,27 +50,27 @@
     white-space: pre-wrap;
     font-size: .95rem;
   }
-  .btn-wrap { text-align: center; margin: 24px 0; }
-  button {
-    background: var(--blue);
-    color: #fff;
-    border: none;
-    font-size: 1.1rem;
-    font-weight: 600;
-    padding: 14px 48px;
-    border-radius: 8px;
-    cursor: pointer;
-    box-shadow: 0 3px 10px rgba(26,82,118,.35);
-    transition: background .2s, transform .1s;
+  .banner {
+    background: #e8f6ef;
+    border: 1px solid #27ae60;
+    border-radius: 10px;
+    padding: 16px 20px;
+    margin-bottom: 20px;
+    text-align: center;
+    color: #14603a;
   }
-  button:hover { background: #14405d; }
-  button:active { transform: scale(.98); }
-  .note { text-align: center; font-size: .8rem; color: #777; margin-top: 8px; }
+  .banner p { margin: 4px 0; }
 </style>
 </head>
 <body>
 <div class="container">
   <h1>Appeal to NMC: Mandatory Rainwater Harvesting Before Kumbh Mela</h1>
+
+  <div class="banner">
+    <p><strong>This campaign has been complete. Thank you so much for your support.</strong></p>
+    <p>We have received the response from Nashik Trimbakeshwar Kumbh Mela Authority.</p>
+    <p>We will follow up about the implementation with all concerning departments.</p>
+  </div>
 
   <div class="card">
     <div class="meta">
@@ -120,7 +120,7 @@ Proposed Immediate Next Steps
 
 Capturing every drop in the remaining weeks of this rainy season will ensure Nashik is fully prepared to welcome millions of devotees safely, without compromising road safety or the daily water needs of its citizens.
 
-
+Thank you for your time, leadership, and dedicated service to Nashik.
 
 Copy to:
 Prime Minister's Office (PMO)
@@ -130,34 +130,6 @@ Divisional Commissioner of Nashik
 Mayor - Nashik City</div>
   </div>
 
-  <div class="btn-wrap">
-    <button onclick="mailNow()">📧 Mail now</button>
-    <p class="note">Opens your default mail app with the draft above pre-filled.</p>
-  </div>
 </div>
-
-<script>
-function mailNow() {
-  const to = 'commissioner@nmc.gov.in';
-  const cc = [
-    'cm@maharashtra.gov.in',
-    'himgauriaher@gmail.com',
-    'min.wrd@maharashtra.gov.in',
-    'girishdmahajan@gmail.com',
-    'divcom.nashik@maharashtra.gov.in',
-    'godavarinmc@gmail.com',
-    'crunsk-divcom@mah.gov.in',
-    'rosblog3@gmail.com', 
-    'panditr138@gmail.com',
-    'savetapovan@gmail.com'
-  ].join(',');
-  const subject = document.getElementById('subjectText').textContent.trim();
-  const body = document.getElementById('bodyText').textContent;
-  window.location.href = 'mailto:' + to
-    + '?cc=' + encodeURIComponent(cc)
-    + '&subject=' + encodeURIComponent(subject)
-    + '&body=' + encodeURIComponent(body);
-}
-</script>
 </body>
 </html>
